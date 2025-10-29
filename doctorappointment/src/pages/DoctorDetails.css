@@ -1,0 +1,43 @@
+.doctor-details-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-card {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.doctor-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+}
+
+.doctor-info h2 {
+  margin-bottom: 0.8rem;
+  color: #007bff;
+}
+
+.doctor-info p {
+  margin: 0.4rem 0;
+  font-size: 15px;
+}
+
+.table {
+  margin-top: 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.text-danger {
+  color: red;
+  font-weight: bold;
+}

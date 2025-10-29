@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6Rl0/TtQjsDKHrizQg+dMvPR+SEij0SrDncAl8tqOCg=",
+  "Source": "DAS.API",
+  "BasePath": "_content/DAS.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

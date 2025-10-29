@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DAS.Application\DAS.Application.csproj" />
+    <ProjectReference Include="..\DAS.Infrastructure\DAS.Infrastructure.csproj" />
+    <ProjectReference Include="..\DAS.Domain\DAS.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

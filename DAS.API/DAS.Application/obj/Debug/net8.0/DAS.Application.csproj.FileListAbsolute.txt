@@ -1,0 +1,11 @@
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\bin\Debug\net8.0\DAS.Application.deps.json
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\bin\Debug\net8.0\DAS.Application.dll
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\bin\Debug\net8.0\DAS.Application.pdb
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.AssemblyInfoInputs.cache
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.AssemblyInfo.cs
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.csproj.CoreCompileInputs.cache
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.dll
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\refint\DAS.Application.dll
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\DAS.Application.pdb
+D:\Techtalk2025\Techtalk2025\projectsrc\DAS\DAS.API\DAS.Application\obj\Debug\net8.0\ref\DAS.Application.dll

@@ -1,0 +1,905 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\doctoravailability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\doctoravailability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\dascontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\dascontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\appointmenthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\appointmenthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\doctoravailabilitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\doctoravailabilitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\dto\\appointmenthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\dto\\appointmenthistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\doctoravailabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\doctoravailabilitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\appointmenthistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\appointmenthistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\appointmenthistoryimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\appointmenthistoryimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\appointmentimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\appointmentimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\authimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\authimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\doctoravailabilityimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\doctoravailabilityimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\doctorimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\doctorimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\patientimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\patientimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryimplementation\\userimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryimplementation\\userimplementationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\iappointmenthistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\iappointmenthistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\idoctoravailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\idoctoravailabilityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\repositoryinterface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\repositoryinterface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\appointmenthistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\appointmenthistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\doctoravailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\doctoravailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\implementations\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\implementations\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\iappointmenthistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\iappointmenthistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\idoctoravailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\idoctoravailabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.service\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C597B7-EE4F-4F28-BF59-A1724F2ABA08}|DAS.Service\\DAS.Service.csproj|solutionrelative:das.service\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FA38A7F-E48F-469D-B131-9FB2F6D49842}|DAS.API\\DAS.API.csproj|solutionrelative:das.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAB03CD4-9392-4513-BD3F-168C852A01FA}|DAS.Infrastructure\\DAS.Infrastructure.csproj|solutionrelative:das.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB164A0-0A1A-4A55-8FF4-869309B6D6C2}|DAS.Domain\\DAS.Domain.csproj|solutionrelative:das.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|d:\\techtalk2025\\techtalk2025\\projectsrc\\das\\das.api\\das.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A42FB6-C579-4D63-8F19-A9FF7A24FDB8}|DAS.Application\\DAS.Application.csproj|solutionrelative:das.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorAvailability.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\DoctorAvailability.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\DoctorAvailability.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\DoctorAvailability.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\DoctorAvailability.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:39:41.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppointmentHistory.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\AppointmentHistory.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\AppointmentHistory.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\AppointmentHistory.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\AppointmentHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:39:18.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Userdto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Userdto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\Userdto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Userdto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\Userdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:44:44.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\Appointment.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Appointment.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:25:49.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Appointmentdto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Appointmentdto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\Appointmentdto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Appointmentdto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\Appointmentdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:51:26.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAA5wA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:34:24.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\UserService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\UserService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:47:08.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Patientdto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Patientdto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\Patientdto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Patientdto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\Patientdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:35:10.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Doctordto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Doctordto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\Doctordto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Doctordto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\Doctordto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:44:28.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DoctorAvailabilitydto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\DoctorAvailabilitydto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\DoctorAvailabilitydto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\DoctorAvailabilitydto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\DoctorAvailabilitydto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:40:49.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DasContext.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\DasContext.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\DasContext.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\DasContext.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\DasContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:27:53.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\Doctor.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Doctor.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\Doctor.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:10:55.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Authdto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Authdto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\Authdto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\Authdto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\Authdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:55:28.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppointmentHistorydto.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\AppointmentHistorydto.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\DTO\\AppointmentHistorydto.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\DTO\\AppointmentHistorydto.cs",
+              "RelativeToolTip": "DAS.Application\\DTO\\AppointmentHistorydto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:48:30.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:38:09.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\DoctorController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:44:09.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DoctorAvailabilityController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\DoctorAvailabilityController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\DoctorAvailabilityController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\DoctorAvailabilityController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\DoctorAvailabilityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:39:56.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:55:11.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppointmentHistoryController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AppointmentHistoryController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\AppointmentHistoryController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AppointmentHistoryController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\AppointmentHistoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:48:12.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\PatientController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:34:49.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:14:18.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Controllers\\AppointmentController.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "DAS.API\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:50:57.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppointmentHistoryImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AppointmentHistoryImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\AppointmentHistoryImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AppointmentHistoryImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\AppointmentHistoryImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:49:39.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppointmentImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AppointmentImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\AppointmentImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AppointmentImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\AppointmentImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:52:02.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AuthImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\AuthImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\AuthImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\AuthImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:56:05.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DoctorAvailabilityImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\DoctorAvailabilityImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\DoctorAvailabilityImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\DoctorAvailabilityImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\DoctorAvailabilityImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:41:51.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DoctorImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\DoctorImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\DoctorImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\DoctorImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\DoctorImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:45:19.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PatientImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\PatientImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\PatientImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\PatientImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\PatientImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:36:05.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserImplementationRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\UserImplementationRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryImplementation\\UserImplementationRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryImplementation\\UserImplementationRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryImplementation\\UserImplementationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:46:21.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAppointmentHistoryRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAppointmentHistoryRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IAppointmentHistoryRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAppointmentHistoryRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IAppointmentHistoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:50:22.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IAppointmentRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAppointmentRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:52:57.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IAuthRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IAuthRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:56:48.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDoctorAvailabilityRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IDoctorAvailabilityRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IDoctorAvailabilityRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IDoctorAvailabilityRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IDoctorAvailabilityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:42:32.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IDoctorRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IDoctorRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:45:52.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IPatientRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IPatientRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:36:47.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\RepositoryInterface\\IUserRepository.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\RepositoryInterface\\IUserRepository.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\RepositoryInterface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:47:21.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppointmentHistoryService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AppointmentHistoryService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\AppointmentHistoryService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AppointmentHistoryService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\AppointmentHistoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:34:18.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\AppointmentService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AppointmentService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\AppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:48:07.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\AuthService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T04:49:11.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DoctorAvailabilityService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\DoctorAvailabilityService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\DoctorAvailabilityService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\DoctorAvailabilityService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\DoctorAvailabilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T04:48:35.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\DoctorService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\DoctorService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\DoctorService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\DoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:11:11.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\PatientService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Implementations\\PatientService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Implementations\\PatientService.cs",
+              "RelativeToolTip": "DAS.Service\\Implementations\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:35:41.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IAppointmentHistoryService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAppointmentHistoryService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IAppointmentHistoryService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAppointmentHistoryService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IAppointmentHistoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:48:03.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IAppointmentService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAppointmentService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:47:59.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T04:58:23.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IDoctorAvailabilityService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IDoctorAvailabilityService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IDoctorAvailabilityService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IDoctorAvailabilityService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IDoctorAvailabilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T04:57:56.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IDoctorService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IDoctorService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:11:25.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "DAS.Service\\Interfaces\\IPatientService.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Service\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "DAS.Service\\Interfaces\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:19:23.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\Patient.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\Patient.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\Patient.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:21:30.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Program.cs",
+              "RelativeDocumentMoniker": "DAS.API\\Program.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\Program.cs",
+              "RelativeToolTip": "DAS.API\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T04:09:27.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DAS.API\\appsettings.Development.json",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.API\\appsettings.Development.json",
+              "RelativeToolTip": "DAS.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-14T06:57:09.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Models\\User.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Models\\User.cs",
+              "RelativeToolTip": "DAS.Domain\\Models\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:28:29.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "DAS.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "DAS.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:14:14.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "DAS.Domain\\Class1.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Domain\\Class1.cs",
+              "RelativeToolTip": "DAS.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:13:33.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "DAS.Application\\Class1.cs",
+              "ToolTip": "D:\\Techtalk2025\\Techtalk2025\\projectsrc\\DAS\\DAS.API\\DAS.Application\\Class1.cs",
+              "RelativeToolTip": "DAS.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:12:33.308Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
